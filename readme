@@ -1,0 +1,14 @@
+metodos HTTP
+
+GET => Buscar dados na API
+PUT/PATCH => Atualizar algum dado na API
+POST => Criar algum dado na API
+DELETE => Deletar algum dado na API
+
+API REST
+
+Comandos do FastAPI
+
+"python -m venv .venv" (Cria o ambiente virtual)
+
+"pip install -r requirements.txt" 
